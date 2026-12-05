@@ -1,0 +1,11 @@
+
+python-dotenv
+groq
+langchain-groq
+langgraph
+mcp[cli]
+fastapi
+uvicorn  
+requests
+pydantic
+pytest
